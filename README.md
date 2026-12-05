@@ -10,48 +10,6 @@
 
 ---
 
-## 📌 精选项目
-
-<div align="center">
-
-<a href="https://github.com/xinyuzjj/bazz.agent"><img src="https://img.shields.io/badge/⭐_BAZZ.AGENT-去看看-6a11cb?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;&nbsp;
-<a href="https://xinyuzjj.github.io/bazz.agent/"><img src="https://img.shields.io/badge/🖥_在线演示-点我体验-06b6d4?style=for-the-badge"/></a>
-
-<br/>
-
-![Stars](https://img.shields.io/github/stars/xinyuzjj/bazz.agent?style=flat-square&color=8b5cf6&label=Stars)
-![Forks](https://img.shields.io/github/forks/xinyuzjj/bazz.agent?style=flat-square&color=06b6d4&label=Forks)
-![Issues](https://img.shields.io/github/issues/xinyuzjj/bazz.agent?style=flat-square&color=f0b90b&label=Issues)
-![Last Commit](https://img.shields.io/github/last-commit/xinyuzjj/bazz.agent?style=flat-square&color=2ea44f&label=最近提交)
-
-</div>
-
-## 🛠 技术栈
-
-<div align="center">
-
-<a href="https://github.com/LelouchFR/skill-icons"><img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,fastapi,react,vite,tailwindcss,electron,nodejs,sqlite,docker,git,githubactions&titles=true" alt="Tech Stack"/></a>
-
-</div>
-
-## 📊 GitHub 数据
-
-<div align="center">
-
-![Followers](https://img.shields.io/github/followers/xinyuzjj?style=flat-square&color=06b6d4&label=关注者)
-![Total Stars](https://img.shields.io/github/stars/xinyuzjj?style=flat-square&color=8b5cf6&label=收获星标)
-![Total Issues](https://img.shields.io/github/issues/xinyuzjj?style=flat-square&color=f0b90b&label=Issues)
-
-</div>
-
-## 📈 贡献热力图
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/8b5cf6/xinyuzjj" width="100%" alt="contrib chart"/>
-
-</div>
-
 ## 🧊 3D 贡献立体图
 
 <div align="center">
