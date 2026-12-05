@@ -1,12 +1,4 @@
 
-<div align="center">
-
-
-[![Followers](https://img.shields.io/github/followers/xinyuzjj?label=关注&color=06b6d4&style=flat-square)](https://github.com/xinyuzjj)
-[![Stars](https://img.shields.io/github/stars/xinyuzjj/bazz.agent?label=BAZZ.AGENT_Stars&color=2ea44f&style=flat-square)](https://github.com/xinyuzjj/bazz.agent/stargazers)
-[![Visitors](https://komarev.com/ghpvc/?username=xinyuzjj&label=访客&color=8b5cf6&style=flat-square)](https://github.com/xinyuzjj)
-
-</div>
 
 ---
 
