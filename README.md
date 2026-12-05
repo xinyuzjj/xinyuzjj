@@ -1,8 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f0c29,50:6a11cb,100:2575fc&section=header&text=junjunni&fontSize=90&fontColor=ffffff&fontAlignY=42&animation=twinkling" width="100%" alt="banner"/>
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1600&color=00D4FF&center=true&vCenter=true&width=900&lines=%F0%9F%93%A7+%E9%82%AE%E7%AE%B1%EF%BC%9A1105002234%40qq.com;%F0%9F%92%AC+%E5%BE%AE%E4%BF%A1%EF%BC%9Ajunjunnizz;%F0%9F%93%B1+%E7%94%B5%E6%8A%A5%EF%BC%9Ajunjunnizxcz;%F0%9D%95%8F+%E6%8E%A8%E7%89%B9%EF%BC%9A%40hll404357315674" alt="Typing SVG"/></a>
 
 [![Followers](https://img.shields.io/github/followers/xinyuzjj?label=关注&color=06b6d4&style=flat-square)](https://github.com/xinyuzjj)
 [![Stars](https://img.shields.io/github/stars/xinyuzjj/bazz.agent?label=BAZZ.AGENT_Stars&color=2ea44f&style=flat-square)](https://github.com/xinyuzjj/bazz.agent/stargazers)
@@ -109,6 +107,5 @@
 
 **「出手之前，先问你。」** —— 我做 Agent 的第一原则
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2575fc,50:6a11cb,100:0f0c29&section=footer" width="100%" alt="footer"/>
 
 </div>
