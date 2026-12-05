@@ -10,20 +10,6 @@
 
 ---
 
-## 🎯 当前在做什么
-
-<table>
-<tr><td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/⚡_BAZZ.AGENT-主项目-8b5cf6?style=for-the-badge&logo=binance&logoColor=black"/><br><br>会真正动手的币安 **Agent OS**：`📡 扫描 → 🧠 分析 → 💡 提案 → ✅ 你确认 → ⚡ 执行`<br>四大原生能力（MCP / Agentic Wallet / x402 / Skill Hub）熔进一条真实交易闭环
-
-</td><td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/📡_正在深挖-方向-06b6d4?style=for-the-badge"/><br><br>· **x402 / B402** 机器付机器（Permit2 离线签名）<br>· **SMC** 结构分析自动化（BOS/CHoCH · OTE · OB · FVG）<br>· **妖币雷达**追踪战绩系统（moon/dump/expired）<br>· 桌面级 Agent 工程（Electron + PyInstaller）
-
-</td></tr>
-</table>
-
 ## 📌 精选项目
 
 <div align="center">
